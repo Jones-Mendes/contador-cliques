@@ -1,0 +1,52 @@
+.contador {
+  background: #ffffff;
+  border: 1px solid #dbe3ea;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contador-valor {
+  margin: 0 0 16px;
+  font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+  color: #243447;
+  font-weight: 700;
+}
+
+.contador-acoes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contador-botao {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1f8ef1, #1b6fd1);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.contador-botao:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(31, 142, 241, 0.3);
+}
+
+.contador-botao:active {
+  transform: translateY(0);
+}
+
+.contador-botao-limpar {
+  background: #ffffff;
+  color: #1b6fd1;
+  border: 1px solid #1b6fd1;
+}
+
+.contador-botao-limpar:hover {
+  box-shadow: 0 10px 20px rgba(27, 111, 209, 0.2);
+}
